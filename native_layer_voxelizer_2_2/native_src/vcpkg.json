@@ -1,0 +1,7 @@
+{
+  "name": "native-layer-voxelizer-2-2",
+  "version-string": "2.2.0",
+  "dependencies": [
+    "cgal"
+  ]
+}

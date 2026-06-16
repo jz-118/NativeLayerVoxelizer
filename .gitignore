@@ -1,0 +1,25 @@
+# Python / Blender
+__pycache__/
+*.pyc
+
+# Native build outputs
+native_layer_voxelizer_2_2/native_src/build*/
+native_layer_voxelizer_2_2/native_src/out*/
+native_layer_voxelizer_2_2/native_src/.vs/
+
+# CMake / compiler clutter
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.vcxproj*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
